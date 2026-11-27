@@ -19,7 +19,7 @@ Obrigado por dedicar seu tempo para contribuir! Este guia descreve como relatar 
 
 Requisitos
 
-- Node.js 18, 19, 20, 21 ou 22
+- Node.js 22.19 ou superior
 - npm
 
 Setup
@@ -28,7 +28,7 @@ Setup
 git clone https://github.com/hebertcisco/pensador-promise.git
 cd pensador-promise
 npm ci
-npm test
+npm run validate
 ```
 
 Scripts úteis
@@ -36,7 +36,8 @@ Scripts úteis
 - `npm test` — executa testes
 - `npm run test:coverage` — cobertura de testes
 - `npm run build` — compila para `lib/`
-- `npm run lint` / `npm run lint:fix` — lint do código
+- `npm run typecheck` — verifica tipos TypeScript
+- `npm run format:check` — verifica formatação
 
 ## Convenções de código
 
@@ -55,7 +56,7 @@ Checklist
 
 - Inclui descrição do problema e da solução proposta
 - Atualiza ou adiciona testes quando necessário
-- Passa em `npm test` e `npm run lint`
+- Passa em `npm run validate` e `npm run format:check`
 - Atualiza documentação (README/CHANGELOG) quando aplicável
 
 Processo
