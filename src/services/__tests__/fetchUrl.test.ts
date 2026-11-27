@@ -65,7 +65,6 @@ describe('fetchUrl', () => {
   it('should throw a new Error when the request fails with a non-Error value', async () => {
     getRequestMock().mockImplementation(() => {
       // Simula lançar um valor primitivo
-      // eslint-disable-next-line no-throw-literal
       throw 'falha';
     });
 

@@ -81,7 +81,6 @@ describe('fetchPage', () => {
 
   it('should throw a new Error when the request fails with a non-Error value', async () => {
     getRequestMock().mockImplementation(() => {
-      // eslint-disable-next-line no-throw-literal
       throw 'falha';
     });
 
