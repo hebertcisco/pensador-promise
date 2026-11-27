@@ -9,9 +9,7 @@
   <a href="https://www.npmjs.com/package/pensador-promise"><img alt="downloads/week" src="https://img.shields.io/npm/dw/pensador-promise?color=336791"></a>
   <a href="https://www.npmjs.com/package/pensador-promise"><img alt="downloads/month" src="https://img.shields.io/npm/dm/pensador-promise?color=336791"></a>
   <a href="https://www.npmjs.com/package/pensador-promise"><img alt="downloads/total" src="https://img.shields.io/npm/dt/pensador-promise?color=336791"></a>
-  <a href="https://github.com/hebertcisco/pensador-promise/actions/workflows/coverage.yml"><img alt="Coverage" src="https://github.com/hebertcisco/pensador-promise/actions/workflows/coverage.yml/badge.svg"></a>
   <a href="https://github.com/hebertcisco/pensador-promise/actions/workflows/npm-publish.yml"><img alt="Publish" src="https://github.com/hebertcisco/pensador-promise/actions/workflows/npm-publish.yml/badge.svg"></a>
-  <a href="https://codecov.io/gh/hebertcisco/pensador-promise"><img alt="codecov" src="https://codecov.io/gh/hebertcisco/pensador-promise/branch/main/graph/badge.svg?token=ETOV4Z3YZQ"></a>
   <a href="LICENSE.md"><img alt="License" src="https://img.shields.io/badge/license-MIT-336791.svg"></a>
 </p>
 
@@ -25,7 +23,7 @@
 
 ## Requisitos
 
-- Node.js 18, 19, 20, 21 ou 22
+- Node.js 22.19 ou superior
 
 ## Instalação
 
@@ -130,7 +128,8 @@ Scripts úteis
 - `npm test`: roda os testes (Jest)
 - `npm run test:coverage`: cobertura de testes
 - `npm run build`: compila para `lib/`
-- `npm run lint` / `npm run lint:fix`: lint do código
+- `npm run typecheck`: verifica tipos TypeScript
+- `npm run format:check`: verifica formatação
 
 ## Contribuindo
 
