@@ -1,0 +1,8 @@
+{
+  "testEnvironment": "node",
+  "setupFilesAfterEnv": ["<rootDir>/src/jest.setup.ts"],
+  "transform": { "^.+\\.ts$": "ts-jest" },
+  "testMatch": ["<rootDir>/src/**/__tests__/**/*.test.ts"],
+  "clearMocks": true,
+  "collectCoverageFrom": ["src/**/*.ts", "!src/**/__tests__/**/*.ts"]
+}
