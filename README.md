@@ -23,7 +23,7 @@
 
 ## Requisitos
 
-- Node.js 22.19 ou superior
+- Node.js 20.18.1 ou superior
 
 ## Instalação
 
@@ -74,9 +74,7 @@ Exemplo de retorno da busca
 {
   "total": 1,
   "searchTerm": "jesus_cristo",
-  "phrases": [
-    { "author": "Jesus Cristo", "text": "E conhecereis a verdade e a verdade vos libertará." }
-  ]
+  "phrases": [{ "author": "Jesus Cristo", "text": "E conhecereis a verdade e a verdade vos libertará." }]
 }
 ```
 
