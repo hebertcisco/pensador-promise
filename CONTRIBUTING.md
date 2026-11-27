@@ -42,7 +42,7 @@ Scripts úteis
 ## Convenções de código
 
 - TypeScript estrito (veja `tsconfig.json`)
-- Estilo: ESLint + Prettier
+- Estilo: Prettier; tipos verificados pelo TypeScript estrito
 - Evite regressões: adicione/atualize testes quando alterar comportamento
 
 Commits
