@@ -12,7 +12,7 @@ describe('Pensador', () => {
   });
 
   it('Should return a random phrase from a random author', async () => {
-    const { randomPhrase } = await import('..');
+    const { randomPhrase } = await import('../index.js');
     const phrase = await randomPhrase();
     expect(phrase).toHaveProperty('author');
     expect(phrase).toHaveProperty('text');
