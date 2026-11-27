@@ -19,7 +19,7 @@ Obrigado por dedicar seu tempo para contribuir! Este guia descreve como relatar 
 
 Requisitos
 
-- Node.js 22.19 ou superior
+- Node.js 20.18.1 ou superior
 - npm
 
 Setup
